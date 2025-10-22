@@ -1,0 +1,2 @@
+export const acheteurs = ["Julian","Marion","Franck","Pascale","Lorris","Renata","Dorian","Alexia"];
+export const beneficiaires = ["Julian","Marion","Franck","Pascale","Lorris","Renata","Dorian","Alexia","Milan","Deva","Marie-Louise"];
